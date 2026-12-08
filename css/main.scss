@@ -34,6 +34,24 @@ code {
     color: #002b72;
 }
 
+div.highlighter-rouge pre.highlight,
+pre {
+  background-color: #eef4ff;
+  color: #002b72;
+  border: 1px solid #b8d2ff;
+  border-radius: 8px;
+  padding: 16px;
+  overflow-x: auto;
+  line-height: 1.5;
+}
+
+/* 코드 블록 내부의 code 태그가 인라인 스타일을 덮어쓰지 않도록 초기화 */
+pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
+
 // divs
 
 .pull-left {
